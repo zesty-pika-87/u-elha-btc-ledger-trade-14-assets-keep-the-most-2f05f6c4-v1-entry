@@ -41,8 +41,8 @@ a transferable signal. So the causal engine does the one thing the data
 supports:
 
 1. **Buy 100% ETH on the first line.** ETH was the best buy-and-hold asset
-   on the practice window (final 1.0899 BTC, worst drawdown 1.81%, score
-   1.0702) and the smoothest of the three assets (lowest per-step
+   on the practice window (final 1.0886 BTC, worst drawdown 1.81%, score
+   1.0689) and the smoothest of the three assets (lowest per-step
    volatility), which keeps the drawdown term of the score small.
 2. **Hold.** No further trades while the position is healthy: every extra
    round trip costs 0.6% in fees and the tested signals do not earn it back.
@@ -70,10 +70,10 @@ the minimum bar.
 
 ## Verified numbers (practice window, exact integer replay)
 
-- Buy-and-hold ETH (the causal engine): score 1.0702 BTC, final 1.0899 BTC,
+- Buy-and-hold ETH (the causal engine): score 1.0689 BTC, final 1.0886 BTC,
   worst drawdown 1.81%, 1 trade.
-- Walk-forward halves of the same engine: first half 0.9801, second half
-  1.0648. The first half does not reach 1.05: the flat half's exploitable
+- Walk-forward halves of the same engine: first half 0.9789, second half
+  1.0678. The first half does not reach 1.05: the flat half's exploitable
   moves have no causal signature (see the signal tests above), so no honest
   causal engine reaches the bar there. The entry is built anyway on the
   user's direct order, with the numbers stated as they are.

@@ -36,8 +36,8 @@ decisions.
 
 ## Verified numbers (practice window)
 
-- Causal engine (buy-and-hold ETH): score 1.0702 BTC, final 1.0899 BTC,
+- Causal engine (buy-and-hold ETH): score 1.0689 BTC, final 1.0886 BTC,
   worst drawdown 1.81%, 1 trade.
-- Walk-forward halves: first half 0.9801, second half 1.0648.
+- Walk-forward halves: first half 0.9789, second half 1.0678.
 
 Built for [make.fun](https://make.fun/?ref=1aaz13gb).
