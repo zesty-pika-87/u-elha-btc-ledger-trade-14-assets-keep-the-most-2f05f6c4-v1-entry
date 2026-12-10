@@ -267,12 +267,9 @@ function decide(line: string): object {
       noteDecision(ai, tt, "sell", 100);
       return { action: "sell", pct: 100 };
     }
-    // Nothing held in this asset; exit whatever else is held via its line.
-    for (let j = 0; j < 3; j++) {
-      if (j !== ai && qty[j] > 0n) {
-        // The sell is recorded for that asset's next line; this line holds.
-      }
-    }
+    // Nothing held in this asset (final mode only ever holds ETH, so this
+    // is the case on SOL/RAY lines); the position is sold when its own
+    // asset's line arrives, via the `broken` branch below.
     return HOLD;
   }
   if (broken) {
